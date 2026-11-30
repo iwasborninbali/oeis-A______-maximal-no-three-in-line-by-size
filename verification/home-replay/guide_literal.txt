@@ -1,0 +1,6 @@
+n=1 sets without three collinear points (the empty set included): 2; maximal by size k=1..2: 1 0
+n=2 sets without three collinear points (the empty set included): 16; maximal by size k=1..4: 0 0 0 1
+n=3 sets without three collinear points (the empty set included): 230; maximal by size k=1..6: 0 0 0 5 16 2
+n=4 sets without three collinear points (the empty set included): 4812; maximal by size k=1..8: 0 0 0 2 8 210 116 11
+n=5 sets without three collinear points (the empty set included): 109536; maximal by size k=1..10: 0 0 0 0 0 152 1468 3474 520 32
+n=6 sets without three collinear points (the empty set included): 3599697; maximal by size k=1..12: 0 0 0 0 0 8 172 11955 49332 49830 5064 50

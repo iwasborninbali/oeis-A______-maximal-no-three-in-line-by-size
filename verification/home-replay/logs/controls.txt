@@ -1,0 +1,14 @@
+n=2 files=1 all_sets=16 maximal=1 cpu_seconds=0 profile=[0, 0, 0, 1] equals_table=True
+NO RESULT IN logs/det-2.txt
+n=3 files=1 all_sets=230 maximal=23 cpu_seconds=0 profile=[0, 0, 0, 5, 16, 2] equals_table=True
+n=3 files=1 all_sets=230 maximal=23 cpu_seconds=0 profile=[0, 0, 0, 5, 16, 2] equals_table=True
+n=4 files=1 all_sets=4812 maximal=347 cpu_seconds=0 profile=[0, 0, 0, 2, 8, 210, 116, 11] equals_table=True
+n=4 files=1 all_sets=4812 maximal=347 cpu_seconds=0 profile=[0, 0, 0, 2, 8, 210, 116, 11] equals_table=True
+n=5 files=1 all_sets=109536 maximal=5646 cpu_seconds=0 profile=[0, 0, 0, 0, 0, 152, 1468, 3474, 520, 32] equals_table=True
+n=5 files=1 all_sets=109536 maximal=5646 cpu_seconds=0 profile=[0, 0, 0, 0, 0, 152, 1468, 3474, 520, 32] equals_table=True
+n=6 files=1 all_sets=3599697 maximal=116411 cpu_seconds=0 profile=[0, 0, 0, 0, 0, 8, 172, 11955, 49332, 49830, 5064, 50] equals_table=True
+n=6 files=1 all_sets=3599697 maximal=116411 cpu_seconds=0 profile=[0, 0, 0, 0, 0, 8, 172, 11955, 49332, 49830, 5064, 50] equals_table=True
+n=7 files=1 all_sets=101612896 maximal=2445518 cpu_seconds=1 profile=[0, 0, 0, 0, 0, 0, 0, 4136, 97712, 864918, 1158976, 305960, 13684, 132] equals_table=True
+n=7 files=1 all_sets=101612896 maximal=2445518 cpu_seconds=2 profile=[0, 0, 0, 0, 0, 0, 0, 4136, 97712, 864918, 1158976, 305960, 13684, 132] equals_table=True
+n=8 files=1 all_sets=4113975079 maximal=66509584 cpu_seconds=49 profile=[0, 0, 0, 0, 0, 0, 0, 228, 8240, 728956, 9888900, 32215908, 20739920, 2853164, 73888, 380] equals_table=True
+n=8 files=1 all_sets=4113975079 maximal=66509584 cpu_seconds=77 profile=[0, 0, 0, 0, 0, 0, 0, 228, 8240, 728956, 9888900, 32215908, 20739920, 2853164, 73888, 380] equals_table=True

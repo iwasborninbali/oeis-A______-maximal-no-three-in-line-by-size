@@ -1,9 +1,9 @@
 # OEIS candidate (no A-number yet): maximal no-three-in-line subsets by size
 
 <!-- oeis-status:begin -->
-**OEIS status: not submitted; no A-number yet** (lab registry, 29 Nov 2026).
+**OEIS status: not submitted; no A-number yet** (lab registry, 30 Nov 2026).
 
-- A______, triangle: maximal no-three-in-line subsets of the n X n grid by size: **candidate** (2026-11-29: literature search (LITERATURE-SEARCH.md): partly-known. Least sizes and numbers of smallest maximal sets published (Aichholzer, Eppstein and Hainzl, arXiv:2203.13170, Table 1; A277433); the la). Certificate: partial.
+- A______, triangle: maximal no-three-in-line subsets of the n X n grid by size: **verified** (2026-11-30: certificate complete: both enumerators replayed whole at home (n = 10: 512 shards each), read by the guide; the guide's literal count for n <= 6). Certificate: complete.
 
 Rules and the full registry: [athanor-oeis](https://github.com/iwasborninbali/athanor-oeis/blob/main/REGISTRY.md).
 <!-- oeis-status:end -->
@@ -39,7 +39,7 @@ The source's row-based program enumerates admissible row patterns, maintains occ
 
 ## Verification
 
-Both C enumerators have been replayed for n=2..7; n=1 was independently brute forced. The n=8 replay status, the archive audit for n=10 and the limits on n=9 are recorded in [CERTIFICATE.md](CERTIFICATE.md). Checks of stored outputs are not independent re-enumeration.
+Both C enumerators were run whole for every n up to 10 on the lab's home machine (29 Nov to 1 Dec 2026; n = 10 in 512 shards each: 7,287,023,194,031 sets without three collinear points, 56,412,888,628 of them maximal, by both programs), and every row equals the table. Both programs were read line by line by the lab's guide, whose own literal count (`verification/guide_literal.cpp`) reproduces rows n = 1..6. Commands, logs, hashes and what is not covered are in [CERTIFICATE.md](CERTIFICATE.md); the replay is in `verification/home-replay/`.
 
 ## Prior art and credit
 
@@ -58,7 +58,7 @@ python3 verification/audit_archive.py
 python3 verification/check_n8.py
 ```
 
-Expected profile lines and archive results are in `verification/logs/`. Full n=9 and n=10 re-enumeration is not included in these commands.
+Expected profile lines and archive results are in `verification/logs/`. The full re-enumeration of n=9 (about an hour for each program) and n=10 (about 27 and 79 core-hours) is `verification/home-replay/run.sh`; the guide's literal count is `g++ -O2 -std=c++17 verification/guide_literal.cpp -o guide_literal && ./guide_literal 6`.
 
 ## Provenance
 
