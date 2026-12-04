@@ -1,7 +1,7 @@
 # OEIS candidate (no A-number yet): maximal no-three-in-line subsets by size
 
 <!-- oeis-status:begin -->
-**OEIS status: not submitted; no A-number yet** (lab registry, 3 Dec 2026).
+**OEIS status: not submitted; no A-number yet** (lab registry, 4 Dec 2026).
 
 - A______, triangle: maximal no-three-in-line subsets of the n X n grid by size: **verified** (2026-11-30: certificate complete: both enumerators replayed whole at home (n = 10: 512 shards each), read by the guide; the guide's literal count for n <= 6). Certificate: complete.
 
